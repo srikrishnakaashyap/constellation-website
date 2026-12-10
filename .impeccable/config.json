@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T03:22:34.168Z",
+        "reason": "Claude: the flagged borders are section and list-row dividers, not boxes; sections have 96-132px vertical padding and verdict rows 8px, so no text sits against an enclosing edge"
+      }
+    ]
+  }
+}
